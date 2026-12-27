@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Software Developer',
     'Backend Engineer',
     'Computer Vision Dev',
-    'AI Tools Enthusiast',
+    'Node.js & Python Developer',
     'Problem Solver'
   ];
   let wi = 0, ci = 0, deleting = false, speed = 100;

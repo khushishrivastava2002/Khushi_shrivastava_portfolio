@@ -534,7 +534,7 @@ nav { display: flex; align-items: center; gap: 6px; }
 /* =========================================
    EXPERIENCE
    ========================================= */
-#experience { padding: var(--section-gap) 0; }
+#experience, #education { padding: var(--section-gap) 0; }
 
 .timeline {
   max-width: 840px;
@@ -774,7 +774,7 @@ nav { display: flex; align-items: center; gap: 6px; }
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 18px;
 }
 
